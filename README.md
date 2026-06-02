@@ -1,1 +1,27 @@
-# github-final-project
+# Simple Interest Calculator
+
+## Description
+A simple interest calculator that computes interest based on principal, rate, and time.
+
+## Formula
+Simple Interest (SI) = (P × R × T) / 100
+
+Where:
+- **P** = Principal amount
+- **R** = Annual interest rate (%)
+- **T** = Time period (in years)
+
+## Example
+- Principal: $1000
+- Rate: 5%
+- Time: 3 years
+- **SI = (1000 × 5 × 3) / 100 = $150**
+
+## Usage
+Input the principal, rate, and time to calculate the simple interest owed or earned.
+
+## License
+This project is licensed under the Apache License 2.0
+
+## Contributing
+All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
